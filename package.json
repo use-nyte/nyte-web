@@ -28,7 +28,7 @@
     "@storybook/addon-docs": "10.6.8",
     "@tailwindcss/vite": "4.3.0",
     "@tanstack/router-cli": "1.168.0",
-    "@tanstack/router-plugin": "1.169.0",
+    "@tanstack/router-plugin": "1.170.0",
     "@types/node": "26.6.11",
     "@use-nyte/eslint-config": "2.1.1",
     "@use-nyte/prettier-config": "2.0.5",
